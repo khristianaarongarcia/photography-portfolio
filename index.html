@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elena Vasquez | Fine Art Photography</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Elena Vasquez</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-social">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1920')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1920')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1529636798458-92182e662485?w=1920')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-intro">Fine Art Photography</span>
+            <h1>Capturing Life's<br><em>Beautiful Moments</em></h1>
+            <p>Wedding, Portrait & Lifestyle Photography based in Los Angeles</p>
+            <div class="hero-cta">
+                <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+                <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+        </div>
+        <div class="slider-nav">
+            <button class="slider-dot active" data-slide="0"></button>
+            <button class="slider-dot" data-slide="1"></button>
+            <button class="slider-dot" data-slide="2"></button>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="intro">
+        <div class="container">
+            <div class="intro-content">
+                <span class="section-tag">Welcome</span>
+                <h2>I believe in capturing authentic moments that tell your unique story</h2>
+                <p>Every photograph is a chapter in your story. My approach combines timeless elegance with candid emotion, creating images that you'll treasure for generations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2>Selected Works</h2>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="portrait">Portrait</button>
+                <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+                <button class="filter-btn" data-filter="editorial">Editorial</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item wedding" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800" alt="Wedding Photo 1">
+                    <div class="portfolio-overlay">
+                        <span class="category">Wedding</span>
+                        <h3>Sarah & James</h3>
+                        <a href="#" class="view-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item portrait" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800" alt="Portrait 1">
+                    <div class="portfolio-overlay">
+                        <span class="category">Portrait</span>
+                        <h3>Natural Light Series</h3>
+                        <a href="#" class="view-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item lifestyle tall" data-category="lifestyle">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800" alt="Lifestyle 1">
+                    <div class="portfolio-overlay">
+                        <span class="category">Lifestyle</span>
+                        <h3>Golden Hour Moments</h3>
+                        <a href="#" class="view-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item wedding" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800" alt="Wedding Photo 2">
+                    <div class="portfolio-overlay">
+                        <span class="category">Wedding</span>
+                        <h3>Emma & Michael</h3>
+                        <a href="#" class="view-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item editorial wide" data-category="editorial">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1200" alt="Editorial 1">
+                    <div class="portfolio-overlay">
+                        <span class="category">Editorial</span>
+                        <h3>Vogue Feature</h3>
+                        <a href="#" class="view-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item portrait" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=800" alt="Portrait 2">
+                    <div class="portfolio-overlay">
+                        <span class="category">Portrait</span>
+                        <h3>Studio Sessions</h3>
+                        <a href="#" class="view-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item wedding" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=800" alt="Wedding Photo 3">
+                    <div class="portfolio-overlay">
+                        <span class="category">Wedding</span>
+                        <h3>Coastal Romance</h3>
+                        <a href="#" class="view-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item lifestyle" data-category="lifestyle">
+                    <img src="https://images.unsplash.com/photo-1504439904031-93ded9f93e4e?w=800" alt="Lifestyle 2">
+                    <div class="portfolio-overlay">
+                        <span class="category">Lifestyle</span>
+                        <h3>Family Stories</h3>
+                        <a href="#" class="view-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600" alt="Elena Vasquez">
+                    <div class="image-frame"></div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">About Me</span>
+                    <h2>Hello, I'm Elena</h2>
+                    <p class="lead">A fine art photographer with over 10 years of experience capturing life's most precious moments.</p>
+                    <p>My journey with photography began in the streets of Barcelona, where I fell in love with the way light dances through narrow alleyways. Today, I bring that same wonder and curiosity to every shoot.</p>
+                    <p>I believe the best photographs happen when people feel comfortable, genuine, and free. My style is a blend of timeless elegance and modern artistry – images that feel both classic and fresh.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Weddings Shot</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Awards Won</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Work With Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Services</span>
+                <h2>What I Offer</h2>
+                <p>Tailored photography packages to capture your special moments</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=600" alt="Wedding Photography">
+                    </div>
+                    <div class="service-content">
+                        <h3>Wedding Photography</h3>
+                        <p>Full-day coverage of your special day, from getting ready to the last dance. Includes engagement session and premium album.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check"></i> 8-12 hours coverage</span>
+                            <span><i class="fas fa-check"></i> Second photographer</span>
+                            <span><i class="fas fa-check"></i> 500+ edited photos</span>
+                        </div>
+                        <span class="price">Starting at $4,500</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?w=600" alt="Portrait Photography">
+                    </div>
+                    <div class="service-content">
+                        <h3>Portrait Sessions</h3>
+                        <p>Individual, couple, or family portraits in studio or on location. Perfect for professional headshots or personal keepsakes.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check"></i> 1-2 hours session</span>
+                            <span><i class="fas fa-check"></i> Multiple looks/outfits</span>
+                            <span><i class="fas fa-check"></i> 30+ edited photos</span>
+                        </div>
+                        <span class="price">Starting at $500</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?w=600" alt="Lifestyle Photography">
+                    </div>
+                    <div class="service-content">
+                        <h3>Lifestyle & Events</h3>
+                        <p>Capturing authentic moments at events, celebrations, and everyday life. Documentary-style approach for genuine storytelling.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check"></i> Flexible hours</span>
+                            <span><i class="fas fa-check"></i> Natural, candid style</span>
+                            <span><i class="fas fa-check"></i> Quick turnaround</span>
+                        </div>
+                        <span class="price">Starting at $350/hr</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Kind Words</span>
+                <h2>What Clients Say</h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <p>"Elena captured our wedding day in the most magical way. Looking at our photos feels like reliving every beautiful moment. She has an incredible eye for emotion and light."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=47" alt="Jessica & Mark">
+                        <div class="author-info">
+                            <h4>Jessica & Mark Thompson</h4>
+                            <span>Wedding, Malibu 2024</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Working with Elena was an absolute dream. She made me feel so comfortable during my portrait session, and the results exceeded all my expectations. True artistry!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=32" alt="Amanda K.">
+                        <div class="author-info">
+                            <h4>Amanda Kennedy</h4>
+                            <span>Portrait Session 2024</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Elena photographed our family reunion, and the candid shots she captured are priceless. She has this gift of being everywhere yet invisible – pure documentary magic."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=52" alt="The Martinez Family">
+                        <div class="author-info">
+                            <h4>The Martinez Family</h4>
+                            <span>Family Event 2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-dot active" data-index="0"></button>
+                <button class="testimonial-dot" data-index="1"></button>
+                <button class="testimonial-dot" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed -->
+    <section class="instagram">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">@elenavasquez.photo</span>
+                <h2>Follow Along on Instagram</h2>
+            </div>
+        </div>
+        <div class="instagram-grid">
+            <a href="#" class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400" alt="Instagram 1">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </a>
+            <a href="#" class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400" alt="Instagram 2">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </a>
+            <a href="#" class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" alt="Instagram 3">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </a>
+            <a href="#" class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400" alt="Instagram 4">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </a>
+            <a href="#" class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400" alt="Instagram 5">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </a>
+            <a href="#" class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1504439904031-93ded9f93e4e?w=400" alt="Instagram 6">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2>Let's Create Something Beautiful</h2>
+                    <p>I'd love to hear about your vision. Whether you're planning a wedding, need portraits, or have a creative project in mind – let's connect and bring your ideas to life.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:hello@elenavasquez.com">hello@elenavasquez.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span>Phone</span>
+                                <a href="tel:+15551234567">+1 (555) 123-4567</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span>Location</span>
+                                <p>Los Angeles, CA<br>Available Worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service">
+                                <option value="">Select a service</option>
+                                <option value="wedding">Wedding Photography</option>
+                                <option value="portrait">Portrait Session</option>
+                                <option value="lifestyle">Lifestyle & Events</option>
+                                <option value="editorial">Editorial/Commercial</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date (if applicable)</label>
+                            <input type="date" id="date">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Tell Me About Your Vision</label>
+                            <textarea id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="footer-logo">Elena Vasquez</a>
+                <p>Fine art photography capturing life's beautiful moments.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                <nav class="footer-nav">
+                    <a href="#home">Home</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <p class="copyright">&copy; 2025 Elena Vasquez Photography. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
